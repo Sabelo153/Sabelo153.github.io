@@ -3,6 +3,7 @@
 A responsive static portfolio highlighting web development, security operations projects and IT skills.
 
 ## Projects
+- [Core 1 Practice Lab demo](https://sabelo153.github.io/core1-practice/)
 - [Sentinel AI Security Suite source](https://github.com/Sabelo153/Sentinel-AI-Security-Suite)
 - [Vital Force Services source](https://github.com/Sabelo153/vital-force-services)
 - [Vital Force Services website](https://vitalforceservices.co.za)
